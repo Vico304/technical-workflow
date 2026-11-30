@@ -1,6 +1,6 @@
 {
   "name": "technical-workflow",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "技术协作与中文技术写作：工程决策、实现、操作、验证，以及语义保真、证据表达和操作文档。",
   "author": {
     "name": "Vico304"
